@@ -1,4 +1,4 @@
-profile.vue
+Profile.vue
 
 <template>
 <head>
